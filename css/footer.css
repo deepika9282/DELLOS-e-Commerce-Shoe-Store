@@ -1,0 +1,163 @@
+/* Footer styles */
+
+footer {
+    background: linear-gradient(90deg, #1c1f4a, #1e2746);
+    color: #ffffffcc;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 3rem 2rem 1rem;
+    margin-top: 2rem;
+}
+
+.footer1 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    padding-bottom: 2rem;
+}
+
+.newsletter {
+    max-width: 400px;
+}
+
+.heading1 h1 {
+    font-size: 1.8rem;
+    color: #ffc107;
+    margin-bottom: 0.5rem;
+}
+
+.heading1 p {
+    font-size: 0.95rem;
+    color: #ddd;
+    margin-bottom: 1rem;
+}
+
+.userInput {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.userInput input[type="email"] {
+    flex: 1;
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+    font-size: 0.95rem;
+}
+
+.userInput button {
+    padding: 0.5rem 1.2rem;
+    border: none;
+    border-radius: 25px;
+    background-color: #ffc107;
+    color: #1c1f4a;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.userInput button:hover {
+    background-color: #e0a800;
+}
+
+.shareus {
+    max-width: 250px;
+}
+
+.heading2 h3 {
+    color: #ffc107;
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+
+.links a {
+    color: #fff;
+    font-size: 1.3rem;
+    margin-right: 1rem;
+    transition: color 0.3s ease;
+}
+
+.links a:hover {
+    color: #ffc107;
+}
+
+.footer2 {
+    padding-top: 2rem;
+}
+
+.headings {
+    display: flex;
+    gap: 3rem;
+    margin-bottom: 1rem;
+}
+
+.headings h2 {
+    color: #ffc107;
+    font-size: 1.2rem;
+}
+
+
+.mainitems {
+    display: flex;
+    gap: 3rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+
+.items p,
+.items h4 {
+    margin: 0.5rem 0;
+    font-size: 0.95rem;
+}
+
+.items p a {
+    color: #ffffffcc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.items p a:hover {
+    color: #ffc107;
+}
+
+#contact p {
+    font-size: 0.95rem;
+    color: #ccc;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 1rem;
+    font-size: 0.85rem;
+    color: #999;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .footer1, .mainitems, .headings {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .userInput {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .userInput input,
+    .userInput button {
+        width: 100%;
+    }
+
+    .mainitems {
+        gap: 1.5rem;
+    }
+
+    .headings h2 {
+        margin-left: 0 !important;
+    }
+}

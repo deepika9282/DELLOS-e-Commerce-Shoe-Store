@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dellos Footwear</title>
+    <link rel="stylesheet" href="../css/home.css">
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+  <header>
+    <!--logo for the website-->
+    <div class="logo-container">
+        <a href="../pages/home.html">
+            <img src="../image/logodellos.png" alt="DELLOS Logo" class="logo" style="height: 80px; width: 100px;">
+        </a>
+        
+    </div>
+    <!--navigation bar-->
+    <nav class="navbar">
+      <ul>
+         <li><a href="../pages/home.html">Home</a></li>
+         <li><a href="../pages/product.html">Product</a></li>
+         <li><a href="../pages/aboutus.html">About Us </a></li>
+         <li><a href="../pages/Blog.html">Blog</a></li>
+         <li><a href="../pages/research.html">Research</a></li>
+      </ul>                   
+  </nav>
+    <!--search bar-->
+    <div class="search-container">
+        <input type="text" class="search-box" placeholder="Search for shoes...">
+        <button class="search-button"><i class="fas fa-search"></i></button>
+    </div>
+    <!--cart and wishlist icons-->
+    <div class="cart-container">
+        <a href="#" class="cart-icon" style="margin-right: 8px;">
+            <i class="fas fa-shopping-cart"></i>
+            
+        </a>
+        <a href="#" class="wishlist-icon" style="color: #ef1a1a;font-size: 30px;margin-left: 8px;">
+            <i class="fas fa-heart"></i>
+           
+        </a>
+    </div>
+</header>
+<!--navigation vanda muni ko section -->
+
+    <section class="hero">
+       <div class="cover">
+        <video autoplay loop class="videoback" muted>
+            <source src="../video/home cover.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <h2>Step into Adventure with Dellos</h2>
+        <button class="shopnow"><a href="product.html" class="ashop">Discover Our Collections</a></button>
+       </div>
+    </section>
+    <!--new arrivals haru ko section-->
+    <section class="products">
+        <h3>New Arrivals</h3>
+        <div class="product-grid">
+          <div class="product">
+            <img src="../images/s6.jpg" alt="New Balance Sneaker">
+            <h4>New Balance</h4>
+            <p class="price">Rs. 4450</p>
+            <p class="description">Comfort and style for your everyday adventure.</p>
+            <span class="rating"></span>
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star"></span>
+            <span class="fa fa-star"></span>
+            <div class="actions">
+                <button class="buy-now">Buy Now</button>
+                <button class="add-to-cart-btn" data-name="New Balance" data-price="Rs. 4450"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+            </div>
+          </div>
+          <div class="product">
+            <img src="../images/s1.jpg" alt="Elegant Ankle High Boots">
+            <h4>Ankle High Boots</h4>
+            <p class="price">Rs. 1500</p>
+            <p class="description">Elegant designs for every occasion.</p>
+            <span class="rating"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+            <div class="actions">
+                
+                <button class="buy-now">Buy Now</button>
+                <button class="add-to-cart-btn" data-name="Ankle High Boots" data-price="Rs. 1500"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+            </div>
+          </div>
+          <div class="product">
+            <img src="../images/s2.jpg" alt="Classic Chelsea Boot">
+            <h4>Chelsea Boot</h4>
+            <p class="price">Rs. 2500</p>
+            <p class="description">Relax in comfort and fashion.</p>
+<!--products lai rating deko-->
+            <span class="rating"></span>
+<span class="fa fa-star checked"></span>
+<span class="fa fa-star checked"></span>
+<span class="fa fa-star"></span>
+<span class="fa fa-star"></span>
+<!--creating buy now buttons -->
+            <div class="actions">
+                <button class="buy-now">Buy Now</button>
+                <button class="add-to-cart-btn" data-name="Chelsea Boot" data-price="Rs. 2500"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+            </div>
+          </div>
+          <div class="product">
+            <img src="../images/s9.jpg" alt="YOGLY Girls Princess Shoes">
+            <h4>YOGLY Shoes</h4>
+            <p class="price">Rs. 3000</p>
+            <p class="description">Perfect for parties, weddings, and dance performances.</p>
+            <span class="rating"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star "></span>
+                <span class="fa fa-star "></span>
+                <span class="fa fa-star "></span>
+            <div class="actions">
+                <button class="buy-now">Buy Now</button>
+                <button class="add-to-cart-btn" data-name="YOGLY Shoes" data-price="Rs. 3000"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+            </div>
+          </div>
+        </div>
+    </section>
+<!--trendings section creation-->
+    <section class="trendings">
+        <h3>Trending Now</h3>
+        <div class="trending-grid">
+          <div class="trending">
+            <img src="../images/s4.jpg" alt="Stylish Air Jordan 1 Sneaker">
+            <h4>Air Jordan 1</h4>
+            <p class="price">Rs. 6999</p>
+            <p class="description">Comfort and iconic style for your everyday fashion.</p>
+            <span class="rating"></span>
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star"></span>
+            <span class="fa fa-star"></span>
+            <div class="actions">
+                <button class="buy-now">Buy Now</button>
+                <button class="add-to-cart-btn" data-name="Air Jordan 1" data-price="Rs. 6999"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+            </div>
+          </div>
+          <div class="trending">
+            <img src="../images/s5.jpg" alt="Classic Nike Air Force 1">
+            <h4>Nike Air Force 1</h4>
+            <p class="price">Rs. 5500</p>
+            <p class="description">Elegant designs for every fashion-forward individual.</p>
+            <span class="rating"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+            <div class="actions">
+                <button class="buy-now">Buy Now</button>
+                <button class="add-to-cart-btn" data-name="Nike Air Force 1" data-price="Rs. 5500"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+            </div>
+          </div>
+          <div class="trending">
+            <img src="../images/s3.jpg" alt="Versatile Nike Casual Shoes">
+            <h4>Nike Air Jordan 1</h4>
+            <p class="price">Rs. 6450</p>
+            <p class="description">Relax in ultimate comfort and style.</p>
+            <span class="rating"></span>
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star"></span>
+            <span class="fa fa-star"></span>
+            <div class="actions">
+                <button class="buy-now">Buy Now</button>
+                <button class="add-to-cart-btn" data-name="Nike Air Jordan 1" data-price="Rs. 6450"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+            </div>
+          </div>
+          <div class="trending">
+            <img src="../images/s10.jpg" alt="Comfortable Kids Sneakers">
+            <h4>Kids Sneakers</h4>
+            <p class="price">Rs. 3450</p>
+            <p class="description">Elegantly designed for children's active lifestyle.</p>
+            <span class="rating"></span>
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star"></span>
+            <span class="fa fa-star"></span>
+            <div class="actions">
+                <button class="buy-now">Buy Now</button>
+                <button class="add-to-cart-btn" data-name="Kids Sneakers" data-price="Rs. 3450"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+     
+
+   
+            
+    <footer>
+        <div class="footer1">
+          <form>
+            <div class="newsletter">
+              <div class="heading1">
+                <!--newsletters banara subscribe ko option haru deko-->
+                <h1>NEWSLETTER</h1>
+                <p>Subscribe to our newsletter for the latest updates and offers.</p>
+              </div>
+              <div class="userInput">
+                <input
+                  type="email"
+                  placeholder="Email"
+                  style="text-align: center;"
+                  required >
+                <button id="Subscribe" type="button"  style="background-color: red;">SUBSCRIBE</button>
+              </div>
+            </div>
+          </form>
+          <div class="shareus">
+            <div class="heading2">
+              <h3>SHARE US IN</h3>
+            </div>
+  <!--social media icon haru laako ani link gareko-->
+            <div class="links">
+              <a href=""> <i class="fa-brands fa-facebook"></i> </a>
+              <a href="#instagram"> <i class="fa-brands fa-instagram"></i> </a>
+              <a href="#twitter"> <i class="fa-brands fa-twitter"></i> </a>
+              <a href="#youtube"> <i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+  
+        <div class="footer2">
+          <div class="navlinks">
+            <div class="headings">
+              <h2 style="padding-left: 10px">Navigation</h2>
+              <h2 style="padding-left: 50px">Other</h2>
+              <h2 style="margin-left: 70px">Our contact</h2>
+            </div>
+  
+            <div class="mainitems">
+                <div class="items" id="1">
+                  <p><a href="#f">About us</a></p>
+                  <p><a href="#">Our products</a></p>
+                  <p><a href="#">Our blog</a></p>
+                  <p><a href="#">Our contact</a></p>
+                  <p><a href="#">Our research</a></p>
+                </div>
+  
+              <div class="items" id="2">
+                <h4>Newsletter</h4>
+                <h4>Terms & conditions</h4>
+                <h4>Customer & Services</h4>
+                
+                <h4>Privacy Policy</h4>
+                <h4>Our cookies</h4>
+                
+
+              </div>
+  
+              <div class="items" id="contact">
+                <p>+97798377488</p>
+               
+                <p>012383464</p>
+                <p>dellosfwear34@gmail.com</p>
+                <p></p>
+              </div>
+            </div>
+          </div>
+          <div class="copyright">
+            <p>&copy; Dellos - All rights reserved.</p>
+          </div>
+        </div>
+    
+</footer>
+<!--add to cart garda popup aaune banako-->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const addToCartButtons = document.querySelectorAll('.add-to-cart-btn');
+
+            addToCartButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Get product details from data attributes
+                    const productName = this.getAttribute('data-name');
+                    const productPrice = this.getAttribute('data-price');
+
+                    // Display alert message
+                    alert(`${productName} (${productPrice}) has been added to your cart!`);
+
+                    // Optional: You could add more advanced cart logic here,
+                    // like updating the cart count, storing items, etc.
+                });
+            });
+        });
+    </script>
+
+    <script src="../Javascript/newsletter.js"></script>
+    <script src="../Javascript/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,481 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header styles */
+.main-header {
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #000;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #cc00002f;
+}
+
+nav a.active {
+    color: #cc000a3f;
+}
+
+/* Hero section */
+.hero {
+    height: 100vh;
+    background: url('../imagess/shoes.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    margin-top: 80px;
+    position: relative;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.hero-content {
+    max-width: 800px;
+    padding: 0 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    font-family: Arial, sans-serif;
+    font-size: 3.8rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.hero p {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+    font-style: italic;
+}
+
+/* Company Profile section */
+.company-profile {
+    padding: 80px 0;
+    background: #f8f9fa;
+}
+
+.profile-showcase {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.profile-image {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+}
+
+/* Mission Vision section */
+.mission-vision {
+    padding: 80px 0;
+}
+
+.mission-vision .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+.section-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+    margin-bottom: 20px;
+}
+
+.mission, .vision {
+    padding: 0 0 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.mission h2, .vision h2 {
+    color: #cc000a;
+    margin: 0 20px 20px;
+}
+
+.mission p, .vision p {
+    padding: 0 20px;
+}
+
+/* Sustainability section */
+.sustainability {
+    padding: 80px 0;
+    background:beige;
+}
+
+.sustainability-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.sustainability-item {
+    background: whitesmoke;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.sustainability-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.sustainability-item h3 {
+    padding: 20px;
+    color: #0066cc;
+}
+
+.sustainability-item p {
+    padding: 0 20px 20px;
+}
+
+/* Global Presence section */
+.global-presence {
+    padding: 80px 0;
+}
+
+.presence-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.presence-content img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+/* Shoe Showcase section */
+.shoe-showcase {
+    padding: 80px 0;
+    background:beige;
+}
+
+.shoe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.shoe-item {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.shoe-item:hover {
+    transform: translateY(-5px);
+}
+
+.shoe-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.shoe-item h3 {
+    padding: 20px 20px 10px;
+    color: #333;
+    font-size: 1.5rem;
+}
+
+.shoe-item p {
+    padding: 0 20px 20px;
+    color: #666;
+}
+
+/* Team section */
+.team {
+    padding: 80px 0;
+    background:rgb(38, 28, 28);
+}
+
+.team h2 {
+    text-align: center;
+    margin-bottom: 50px;
+    color: #333;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 0 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.team-member:nth-last-child(-n+2) {
+    grid-column: span 1;
+}
+
+.team-member:nth-last-child(-n+2) {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 380px;
+}
+
+.team-member {
+    background: beige;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.team-member:hover {
+    transform: translateY(-5px);
+}
+
+.team-img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-bottom: 3px solid #cc000a;
+}
+
+.team-member h3 {
+    margin: 20px 20px 5px;
+    color: #333;
+    font-size: 1.3rem;
+}
+
+.team-member .position {
+    color: #cc000a;
+    font-weight: 500;
+    margin-bottom: 15px;
+    padding: 0 20px;
+}
+
+.team-member .bio {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    padding: 0 20px 20px;
+}
+
+/* Feedback Section */
+.feedback-section {
+    padding: 80px 0;
+    background: #242323;
+}
+
+.feedback-section h2 {
+    text-align: center;
+    margin-bottom: 50px;
+    color: #333;
+}
+
+.feedback-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.feedback-form {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.form-group textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+.submit-btn {
+    background: #cc000a;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s;
+}
+
+.submit-btn:hover {
+    background: #a30008;
+}
+
+/* Responsive design */
+@media (max-width: 992px) {
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .team-member:nth-last-child(-n+2) {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+        padding: 0 15px;
+        white-space: normal;
+    }
+    
+    .hero p {
+        font-size: 1.3rem;
+        padding: 0 15px;
+    }
+    
+    .profile-showcase {
+        grid-template-columns: 1fr;
+    }
+    
+    .profile-image {
+        height: 300px;
+    }
+    
+    .section-image {
+        height: 200px;
+    }
+    
+    .shoe-grid,
+    .team-grid {
+        grid-template-columns: 1fr;
+        padding: 0 20px;
+    }
+    
+    .shoe-item img {
+        height: 250px;
+    }
+    
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .team-img {
+        height: 250px;
+    }
+    
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .team-member {
+        max-width: 400px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+} 
